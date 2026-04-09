@@ -1,0 +1,18 @@
+[package]
+name = "librepods-core"
+version = "0.1.0"
+edition = "2021"
+description = "Cross-platform core library for LibrePods — AirPods AAP/AACP protocol implementation"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/sankeerthrao/librepods"
+
+[dependencies]
+thiserror = "1.0"
+log = "0.4"
+
+[dev-dependencies]
+env_logger = "0.10"
+
+[lib]
+name = "librepods_core"
+path = "src/lib.rs"
